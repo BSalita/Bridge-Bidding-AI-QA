@@ -249,6 +249,24 @@ Top “par-contract” candidates (illustrative) might include **3♠=**, **4♠
 - For each call, estimate \(P(\text{call} \mid \text{auction prefix})\) using historical/BT frequencies.
 - Report the most surprising action(s) and then summarize what each one implies now (what beliefs shifted).
 
+<a id="q11"></a>
+### Q12 (prompt) — “Should I double this contract for penalties?”
+
+**AI speak**: Look at the possible worlds compatible with the bidding so far. Evaluate the probability of the contract making; evaluate the expected gain or loss from doubling. Include in your considerations the possibility that the opponents redouble or retreat to a safer contract. 
+
+**What a good answer should do**:
+
+- Return a **distribution or range**, not only one number (e.g., “most likely 8–9 tricks”).
+- Return a **probable reactione**, whether the opponents will pass, redouble or try to escape.
+- Return **expected score** for each of opponents' options (pass, redouble or escape).
+- Return **possible escape bids and their scores** for each of opponents' possible escape bids.
+- Consider the form of scoring
+
+**Example answer (illustrative, player-facing)**:
+
+If you double the contract, and the opponents leave the double in, they will probably go down two for a score of -500 (a probability of 80%); go down one for a score of -200 (a probability of 10%) or make their contract for a score of 890 (with a probability of 10%). 
+Your expectation is therefore +361. The best alternative strain for the opponents is 4NT, which goes down three. Rational opponents would therefore not try to escape.
+
 ## How to comment
 
 - Preferred: open a GitHub **Discussion** (link here): `(add link)`
